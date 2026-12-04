@@ -1,0 +1,9 @@
+{
+  "day": "2026-12-04",
+  "root_hash": "ef5f2c238775032f10b7fa6078f7db1f2e0686990fc8e81b772ff9f7162efc67",
+  "merkle_root": "0a79df4a2f3452db6286fe498983586eee79f4ef03bb9854e0c421b9d3a47817",
+  "log_size": 138,
+  "prev_root": "01ac699b1837429e842579ebd2e2e29e59bb62f773e168106ee723ace19de53b",
+  "checkpoint": "aisourceoftruth.com/log\n138\nCnnfSi80Uttihv5JiYNYbu559O8Du5hU4MQhudOkeBc=\n",
+  "committed_at": "2026-12-04T06:00:08Z"
+}
